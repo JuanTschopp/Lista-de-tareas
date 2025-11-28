@@ -1,0 +1,34 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Lista de tareas</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Lista de tareas — Block de notas</h1>
+<p>Marca ✓ para aprobado, X para no realizado.</p>
+</header>
+
+
+<section class="notepad" aria-label="Lista de tareas">
+<div class="controls">
+<input id="newTask" type="text" placeholder="Nueva tarea..." />
+<button id="addBtn">Añadir</button>
+</div>
+<ul id="tasks" class="tasks"></ul>
+<footer>
+<span id="count">Tareas: <strong id="total">0</strong></span>
+<button id="clearAll">Limpiar todo</button>
+</footer>
+</section>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
